@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>いばらき地酒ソムリエ認定試験 | ランディングページ案</title>
+  <style>
+    :root {
+      --blue:#0d6fb8;
+      --light:#f5fbff;
+      --accent:#b4007a;
+      --text:#1f2937;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin:0;
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      color:var(--text);
+      background:#fff;
+      line-height:1.7;
+    }
+    .container { width:min(1080px, 92%); margin:0 auto; }
+    .hero {
+      background:linear-gradient(135deg,#e8f4ff,#ffffff 55%);
+      padding:64px 0 48px;
+      border-bottom:1px solid #d6e8f7;
+    }
+    .badge { display:inline-block; background:#d9ecff; color:#0c4f86; padding:6px 14px; border-radius:999px; font-weight:700; }
+    h1 { font-size:clamp(1.9rem,4vw,3.1rem); margin:14px 0 10px; line-height:1.2; color:#083b66; }
+    .lead { font-size:1.1rem; max-width:760px; }
+    .hero-cta { margin-top:26px; display:flex; flex-wrap:wrap; gap:12px; }
+    .btn { padding:12px 20px; border-radius:10px; text-decoration:none; font-weight:700; display:inline-block; }
+    .btn-primary { background:var(--blue); color:#fff; }
+    .btn-secondary { background:#fff; border:2px solid var(--blue); color:var(--blue); }
+
+    section { padding:52px 0; }
+    h2 { color:#0a5f9f; font-size:1.7rem; margin:0 0 16px; }
+    .card {
+      background:var(--light);
+      border:1px solid #d6e8f7;
+      border-radius:16px;
+      padding:24px;
+    }
+    .grid { display:grid; gap:16px; }
+    .grid-2 { grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); }
+    .info-item b { display:block; color:#0b4c81; }
+    .notice { color:var(--accent); font-weight:700; }
+    ul { margin:8px 0 0 1.2em; }
+    .footer {
+      background:#0c3b63;
+      color:#fff;
+      padding:36px 0;
+      margin-top:30px;
+    }
+    .small { font-size:.93rem; opacity:.92; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="badge">令和3年度 実施内容（アーカイブ）</span>
+      <h1>いばらき地酒ソムリエ認定試験</h1>
+      <p class="lead">茨城県の日本酒の認知度向上と消費拡大を目指し、地酒について語り・おすすめできる知識をもつ人材を認定する制度です。過去実施チラシをもとにしたLP化サンプルとして、募集要項を見やすく整理しています。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#entry">申込方法を見る</a>
+        <a class="btn btn-secondary" href="#about">制度の概要</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <div class="container">
+        <h2>制度の概要</h2>
+        <div class="card">
+          「いばらき地酒ソムリエS級認定試験」も実施されており、本試験（認定者）はS級受験資格の要件となります。20歳以上の方なら受験可能で、認定者には認定証およびピンバッジが授与されます。
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <div class="container">
+        <h2>開催情報（過去実績）</h2>
+        <div class="grid grid-2">
+          <div class="card info-item"><b>試験日時</b>令和3年10月26日（火）<br>受付 14:00〜（14:40までに着席）<br>試験 15:00〜16:00（60分）</div>
+          <div class="card info-item"><b>会場</b>フェリヴェールサンシャイン 2階<br>（茨城県水戸市白梅2-3-86）</div>
+          <div class="card info-item"><b>申込期間</b>令和3年9月17日（金）〜10月17日（日）</div>
+          <div class="card info-item"><b>定員</b>100名（先着優先）</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="entry">
+      <div class="container">
+        <h2>申込方法</h2>
+        <div class="card">
+          認定試験サイト内の専用フォームから申込。<br>
+          URL：<a href="https://www.pref.site/ibaraki/jizake-sommelier/">https://www.pref.site/ibaraki/jizake-sommelier/</a>
+          <p class="notice">※ 定員100名（先着優先）のため、定員に達し次第締切となる場合があります。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>出題範囲・当日持参物</h2>
+        <div class="grid grid-2">
+          <div class="card">
+            <b>出題範囲（例）</b>
+            <ul>
+              <li>茨城県産日本酒に関する歴史・文化・地理</li>
+              <li>茨城の酒蔵、銘柄の雑学</li>
+              <li>日本酒の原料、製造方法、品質管理</li>
+              <li>日本酒の楽しみ方や料理との相性、ラベルの読み方</li>
+            </ul>
+          </div>
+          <div class="card">
+            <b>持参する物</b>
+            <ul>
+              <li>受験票（郵送案内に従って持参）</li>
+              <li>本人確認書類（顔写真付き推奨）</li>
+              <li>筆記用具（HBまたはB鉛筆・シャープペンシル・消しゴム）</li>
+              <li>マスク、携帯電話・スマートフォン（必要時）</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <h2 style="color:#fff; margin-top:0;">お問い合わせ先</h2>
+      <p>【制度に関すること】茨城県産業戦略部 技術革新課 地域産業振興室（TEL:029-301-3585）</p>
+      <p>【認定試験の受付など】いばらき地酒ソムリエ認定試験事務局（TEL:029-231-6177）</p>
+      <p class="small">本ページは、提供いただいた「過去実施チラシ画像」をもとに、今後の提案検討向けに再構成したLPサンプルです。</p>
+    </div>
+  </footer>
+</body>
+</html>
